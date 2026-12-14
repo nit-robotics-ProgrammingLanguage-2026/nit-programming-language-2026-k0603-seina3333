@@ -7,7 +7,7 @@ int main(void)
         return 1;
     }
     
-    if (n <= 0)
+    if (n < 0)
     {
         printf("NG\n");
     } else{
